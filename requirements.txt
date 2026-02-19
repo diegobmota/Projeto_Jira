@@ -1,0 +1,16 @@
+# Requisitos do projeto Jira Pipeline - Bronze / Silver / Gold
+# Python >= 3.11 recomendado
+
+# Manipulação de dados e arquivos parquet
+pandas==2.1.0         # Para DataFrames e transformações
+pyarrow==12.0.0       # Para leitura e escrita de arquivos Parquet
+
+# Chamada de APIs e manipulação HTTP
+requests==2.32.0      # Para buscar feriados via API
+
+# Variáveis de ambiente
+python-dotenv==1.1.1  # Para carregar variáveis do .env
+
+# Azure 
+azure-identity==1.16.0        # Autenticação com Azure
+azure-storage-blob==12.24.0   # Upload/Download de blobs no Azure Storage

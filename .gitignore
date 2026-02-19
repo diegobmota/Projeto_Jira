@@ -1,0 +1,46 @@
+# ----------------------------
+# Configurações sensíveis
+# ----------------------------
+.env            # Arquivo com senhas e chaves de API
+
+# ----------------------------
+# Dependências Python
+# ----------------------------
+venv/           # Ambiente virtual
+
+# ----------------------------
+# Dados
+# ----------------------------
+data/           # Dados brutos e sensíveis (Bronze/Silver/Gold)
+*.db            # Bancos SQLite, se houver
+*.sqlite
+
+# ----------------------------
+# Cache e arquivos temporários do Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# ----------------------------
+# Arquivos de IDE e editores
+# ----------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------
+# Sistema operacional
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Outros arquivos temporários
+# ----------------------------
+*.bak
+*.swp
